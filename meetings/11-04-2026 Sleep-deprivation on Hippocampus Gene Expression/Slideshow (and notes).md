@@ -1,8 +1,9 @@
 # R to Python Pipeline: Sleep-deprivation on Hippocampus Gene Expression	
 ### Presented by Aayushma Kunwar, Neuroscience PhD Student  ⬩  **11/04/2026**
+
 See the raw powerpoint [here]([hyperlink to Google slideshow import](https://docs.google.com/presentation/d/1YeMSVHXdG8_wp-_EQBt_GK_AH_qpOuZz/edit?usp=sharing&ouid=101472612575020551817&rtpof=true&sd=true))
 
-View the paper this Journal Club covered here: [Wang et al. (2024)](https://doi.org/10.1016/j.isci.2024.109408)
+The paper this Journal Club covered:
 
 Wang, L., Park, L., Wu, W., King, D., Vega-Medina, A., Raven, F., Martinez, J., Ensing, A., McDonald, K., Yang, Z., Jiang, S., & Aton, S. J. (2024). Sleep-dependent engram reactivation during hippocampal memory consolidation associated with subregion-specific biosynthetic changes. *iScience*, 27(4), Article 109408. [https://doi.org/10.1016/j.isci.2024.109408](https://doi.org/10.1016/j.isci.2024.109408)
 
