@@ -1,7 +1,7 @@
 # R to Python Pipeline: Sleep-deprivation on Hippocampus Gene Expression	
 ### Presented by Aayushma Kunwar, Neuroscience PhD Student  ⬩  **11/04/2026**
 
-See the raw powerpoint [here]([hyperlink to Google slideshow import](https://docs.google.com/presentation/d/1YeMSVHXdG8_wp-_EQBt_GK_AH_qpOuZz/edit?usp=sharing&ouid=101472612575020551817&rtpof=true&sd=true))
+See the raw powerpoint [here](https://docs.google.com/presentation/d/1YeMSVHXdG8_wp-_EQBt_GK_AH_qpOuZz/edit?usp=sharing&ouid=101472612575020551817&rtpof=true&sd=true)
 
 The paper this Journal Club covered:
 
